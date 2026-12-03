@@ -7,15 +7,16 @@
       name="description"
       content="Portfolio de Titouan Genève, étudiant en BTS SIO SLAM passionné par le développement web, la programmation et la cybersécurité."
     />
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
     <title>Titouan Genève | Portfolio BTS SIO SLAM</title>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
+    <!-- En-tête et navigation principale -->
     <header class="site-header" id="navbar">
-      <a class="logo" href="index.html" aria-label="Accueil, Titouan Genève">
+      <span class="logo">
         TG<span>.tech</span>
-      </a>
+      </span>
       <nav class="navbar" aria-label="Navigation principale">
         <ul>
           <li><a href="html/formation.html" class="navbutton">Formation</a></li>
@@ -28,9 +29,18 @@
         </ul>
       </nav>
     </header>
+    <!-- Présentation du portfolio -->
     <main>
       <section class="paragraphe home-intro">
         <p class="eyebrow">Portfolio · BTS SIO option SLAM</p>
+        <!-- Photo de profil et identité de l'étudiant -->
+        <img
+          src="img/photo_profil.webp"
+          alt="Portrait de Titouan Genève"
+          width="500"
+          height="625"
+          class="home-profile-photo"
+        />
         <h1 class="name">Bonjour, je suis <span>Titouan Genève</span></h1>
         <p class="présentation">
           Passionné par la programmation, la cybersécurité et le développement
@@ -41,10 +51,11 @@
         <a class="button-link" href="html/projets.html">Découvrir mes projets</a>
       </section>
     </main>
+    <!-- Pied de page et lien de retour en haut -->
     <footer>
       <a href="#navbar" class="go-up">
         <img
-          src="assets/img/arrow-up.webp"
+          src="img/arrow_up.webp"
           alt="Retour en haut de page"
           class="arrow-up"
         />

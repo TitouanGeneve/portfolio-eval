@@ -1,20 +1,35 @@
 # Portfolio de Titouan Genève
 
 Portfolio personnel réalisé dans le cadre du BTS SIO, option SLAM. Il présente
-mon parcours, mes compétences, mes projets, mes expériences et mes photographies.
+mon parcours, mes compétences, mes projets, mes expériences et mes centres d'intérêt.
 
 ## Aperçu
 
-Le site est une page web statique responsive. Il ne nécessite ni installation de
-dépendances ni étape de compilation.
+Le site est un portfolio statique multi-pages, conçu pour s'adapter aux écrans
+mobiles et aux grands écrans. Il ne nécessite ni dépendance ni compilation.
+
+## Pages
+
+- [`index.html`](index.html) : accueil et présentation
+- [`html/formation.html`](html/formation.html) : parcours scolaire
+- [`html/experiences.html`](html/experiences.html) : expériences professionnelles
+  et participations à des CTF
+- [`html/competences.html`](html/competences.html) : compétences en développement
+- [`html/technologies.html`](html/technologies.html) : logiciels utilisés et lien
+  vers le site d'outils en ligne réalisé
+- [`html/projets.html`](html/projets.html) : projets personnels et scolaires,
+  dont le jeu Clowork Empire
+- [`html/centres_interet.html`](html/centres_interet.html) : galerie photo et
+  bande-annonce du serveur Luanti Dragons et Villages
+- [`html/contact.html`](html/contact.html) : coordonnées et formulaire de contact
 
 ## Technologies
 
-- HTML5 pour la structure et le contenu des pages
-- CSS3 pour la mise en page, les couleurs, les animations et l'adaptation aux
-  différentes tailles d'écran
+- HTML5 sémantique pour la structure et le contenu
+- CSS3 externe pour la mise en page responsive, Flexbox et les animations
 - Images WebP pour les photographies et les icônes
-- Vidéo MP4 de démonstration du jeu Clowork Empire
+- Logos des logiciels intégrés au site en WebP depuis les SVG fournis
+- Vidéos MP4 : présentation de Clowork Empire et bande-annonce de Dragons et Villages
 
 ## Crédits
 
@@ -36,31 +51,47 @@ portfolio-eval/
 │   └── technologies.html
 ├── css/
 │   └── style.css
-├── assets/
+├── img/
 │   ├── favicon.ico
-│   ├── img/
-│   │   ├── 1.webp à 8.webp
-│   │   ├── arrow-up.webp
-│   │   ├── logo/
-│   │   │   ├── adresse.webp
-│   │   │   ├── clockwork_empire.webp
-│   │   │   ├── csharo.webp
-│   │   │   ├── css.webp
-│   │   │   ├── github.webp
-│   │   │   ├── html.webp
-│   │   │   ├── javascript.webp
-│   │   │   ├── linkedin.webp
-│   │   │   ├── luanti.webp
-│   │   │   ├── mail.webp
-│   │   │   ├── phone.webp
-│   │   │   ├── python.webp
-│   │   │   └── sql.webp
-│   │   ├── logo_github.webp
-│   │   ├── logo_linkedin.webp
-│   │   └── photo-profil.webp
-│   └── video/
-│       ├── clockwork_empire.mp4
-│       └── luanti.mp4
+│   ├── porsche.webp
+│   ├── eclipse.webp
+│   ├── annonay_orage.webp
+│   ├── papillon_zygene_carline.webp
+│   ├── lac_brume.webp
+│   ├── laurier_rose_devoluy.webp
+│   ├── ferrari_monaco.webp
+│   ├── papillon_tabac_espagne_devoluy.webp
+│   ├── arrow_up.webp
+│   ├── logo/
+│   │   ├── adresse.webp
+│   │   ├── clockwork_empire.webp
+│   │   ├── csharo.webp
+│   │   ├── css.webp
+│   │   ├── figma.svg
+│   │   ├── figma.webp
+│   │   ├── git.svg
+│   │   ├── git.webp
+│   │   ├── github.svg
+│   │   ├── github.webp
+│   │   ├── github_tools.webp
+│   │   ├── html.webp
+│   │   ├── javascript.webp
+│   │   ├── linkedin.webp
+│   │   ├── luanti.webp
+│   │   ├── mail.webp
+│   │   ├── phone.webp
+│   │   ├── python.webp
+│   │   ├── sql.webp
+│   │   ├── trello.svg
+│   │   ├── trello.webp
+│   │   ├── visualstudio.svg
+│   │   ├── visualstudio.webp
+│   │   ├── vscode.svg
+│   │   └── vscode.webp
+│   └── photo_profil.webp
+├── videos/
+│   ├── clockwork_empire.mp4
+│   └── detv_v1_ba_fr.mp4
 ├── .gitignore
 ├── CNAME
 ├── LICENSE.txt
@@ -69,23 +100,17 @@ portfolio-eval/
 └── README.md
 ```
 
-## Lancer le site
+## Consulter le site
 
-1. Cloner ou télécharger le dépôt.
-2. Ouvrir le dossier du projet dans VS Code.
-3. Ouvrir `index.html` dans un navigateur.
-
-Le formulaire de contact est uniquement présent côté interface. Son action
-cible `mon_action.php`, mais aucun script de traitement n'est fourni.
+Ouvrir `index.html` dans un navigateur. Aucune installation ou commande de
+compilation n'est nécessaire.
 
 ## Modifier le site
 
 - Modifier `index.html` pour changer la page d'accueil.
 - Modifier les pages dans `html/` pour mettre à jour les différentes rubriques.
 - Modifier `css/style.css` pour changer le style et la mise en page responsive.
-- Placer les images et les icônes dans `assets/img/`.
-
-Les pages secondaires partagent la feuille de style `css/style.css`.
+- Placer les images, icônes et le favicon dans `img/`, et les vidéos dans `videos/`.
 
 ## Licence
 
