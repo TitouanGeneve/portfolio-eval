@@ -90,6 +90,7 @@ main {
   flex: 1 1 auto;
 }
 
+/* Le menu se replie sur plusieurs lignes sur les petits écrans. */
 .navbar ul {
   display: flex;
   flex-wrap: wrap;
@@ -319,6 +320,7 @@ h2 {
   margin-top: 1.125rem;
 }
 
+/* Les cartes s'empilent sur mobile puis se répartissent en colonnes. */
 .cases {
   flex: 1 1 100%;
   min-width: min(100%, 14rem);

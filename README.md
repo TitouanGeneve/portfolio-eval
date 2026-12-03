@@ -19,8 +19,9 @@ mobiles et aux grands écrans. Il ne nécessite ni dépendance ni compilation.
   vers le site d'outils en ligne réalisé
 - [`html/projets.html`](html/projets.html) : projets personnels et scolaires,
   dont le jeu Clowork Empire
-- [`html/centres_interet.html`](html/centres_interet.html) : galerie photo et
-  bande-annonce du serveur Luanti Dragons et Villages
+- [`html/centres_interet.html`](html/centres_interet.html) : galerie photo,
+  bande-annonce de Dragons et Villages et présentation de mes maps pour
+  [JMA] Capture The Flag
 - [`html/contact.html`](html/contact.html) : coordonnées et formulaire de contact
 
 ## Technologies
@@ -29,7 +30,8 @@ mobiles et aux grands écrans. Il ne nécessite ni dépendance ni compilation.
 - CSS3 externe pour la mise en page responsive, Flexbox et les animations
 - Images WebP pour les photographies et les icônes
 - Logos des logiciels intégrés au site en WebP depuis les SVG fournis
-- Vidéos MP4 : présentation de Clowork Empire et bande-annonce de Dragons et Villages
+- Vidéos MP4 : présentation de Clowork Empire, bande-annonce de Dragons et
+  Villages et présentation de maps pour [JMA] Capture The Flag
 
 ## Crédits
 
@@ -91,7 +93,8 @@ portfolio-eval/
 │   └── photo_profil.webp
 ├── videos/
 │   ├── clockwork_empire.mp4
-│   └── detv_v1_ba_fr.mp4
+│   ├── detv_v1_ba_fr.mp4
+│   └── maps_jma.mp4
 ├── .gitignore
 ├── CNAME
 ├── LICENSE.txt
