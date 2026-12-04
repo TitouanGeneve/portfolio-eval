@@ -8,6 +8,11 @@ mon parcours, mes compétences, mes projets, mes expériences et mes centres d'i
 Le site est un portfolio statique multi-pages, conçu pour s'adapter aux écrans
 mobiles et aux grands écrans. Il ne nécessite ni dépendance ni compilation.
 
+## Liens
+
+- [Site](https://portfolio.titouan-geneve.tech)
+- [GitHub](https://github.com/TitouanGeneve/portfolio-eval)
+
 ## Pages
 
 - [`index.html`](index.html) : accueil et présentation
